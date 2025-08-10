@@ -1,0 +1,80 @@
+
+    h2.page-title {
+        color: #2e8b57;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+    .table {
+        border-collapse: collapse;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        background-color: white;
+    }
+    .table thead th {
+        background-color: #e6f2ec;
+        color: #2e8b57;
+        font-weight: bold;
+        text-align: center;
+        vertical-align: middle;
+    }
+    .table tbody td {
+        vertical-align: middle;
+    }
+    .btn-primary {
+        background-color: #2e8b57;
+        border-color: #2e8b57;
+    }
+    .btn-primary:hover {
+        background-color: #256b45;
+        border-color: #256b45;
+    }
+    .btn-warning {
+        background-color: #ffc107;
+        border: none;
+    }
+    .btn-danger {
+        background-color: #dc3545;
+        border: none;
+    }
+      /* Navbar custom warna biru cerah */
+      .navbar-custom {
+        background-color: #3cb371; /* biru bootstrap primary */
+        border-color: #006a30ff;
+      }
+      .navbar-custom .navbar-brand,
+      .navbar-custom .navbar-nav>li>a,
+      .navbar-custom .navbar-text {
+        color: #fff;
+      }
+      .navbar-custom .navbar-nav>li>a:hover,
+      .navbar-custom .navbar-nav>li>a:focus,
+      .navbar-custom .navbar-brand:hover {
+        color: #cce5ff;
+        background-color: transparent;
+      }
+      /* Dropdown menu warna */
+      .navbar-custom .dropdown-menu {
+        background-color: #236341ff;
+        border-color: #004085;
+      }
+      .navbar-custom .dropdown-menu>li>a {
+        color: #e0e7ff;
+      }
+      .navbar-custom .dropdown-menu>li>a:hover,
+      .navbar-custom .dropdown-menu>li>a:focus {
+        background-color: #003d7a;
+        color: #ffffff;
+      }
+      /* Icon warna berbeda per kategori */
+      .menu-icon-master { color: #ffc107; } /* kuning */
+      .menu-icon-lainnya { color: #20c997; } /* hijau toska */
+      .menu-icon-dashboard { color: #f15b2a; } /* oranye */
+
+      /* Navbar toggle button putih */
+      .navbar-custom .navbar-toggle {
+        border-color: #004085;
+      }
+      .navbar-custom .navbar-toggle .icon-bar {
+        background-color: #fff;
+      }
+      
+      
